@@ -2,6 +2,7 @@ Welcome to the blockchain wiki!
 
 To hard compile in solc
 `$ solc --combined-json abi,bin Faucet.sol > Faucet.json`
+
 It will create a Faucet.json
 To see the raw Faucet.json,
 $ cat Faucet.json
